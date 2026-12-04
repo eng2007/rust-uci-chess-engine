@@ -1,0 +1,66 @@
+[
+  {
+    "name": "qpd_orthodox",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "b1c3", "g8f6", "c1g5", "f8e7"]
+  },
+  {
+    "name": "qpd_exchange",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "b1c3", "g8f6", "c4d5", "e6d5"]
+  },
+  {
+    "name": "qpd_catalan_setup",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "g2g3", "g8f6", "f1g2", "f8e7"]
+  },
+  {
+    "name": "qpd_tarrasch_structure",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "g1f3", "c7c5", "c4d5", "e6d5"]
+  },
+  {
+    "name": "qpd_ragozin",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "g1f3", "g8f6", "b1c3", "f8b4"]
+  },
+  {
+    "name": "qpd_alatortsev",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "b1c3", "f8e7", "g1f3", "g8f6"]
+  },
+  {
+    "name": "qpd_cambridge_springs_setup",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "b1c3", "g8f6", "c1g5", "b8d7"]
+  },
+  {
+    "name": "qpd_lasker_setup",
+    "moves": ["d2d4", "d7d5", "c2c4", "e7e6", "b1c3", "g8f6", "c1g5", "f8e7", "e2e3", "h7h6"]
+  },
+  {
+    "name": "kid_classical",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "g1f3", "e8g8"]
+  },
+  {
+    "name": "kid_fianchetto",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "g2g3", "f8g7", "f1g2", "e8g8", "g1f3", "d7d6"]
+  },
+  {
+    "name": "kid_saemisch",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "f2f3", "e8g8"]
+  },
+  {
+    "name": "kid_four_pawns",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "f2f4", "e8g8"]
+  },
+  {
+    "name": "kid_averbakh",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "f1e2", "e8g8", "c1g5"]
+  },
+  {
+    "name": "kid_mainline_castled",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "g1f3", "e8g8", "f1e2", "e7e5", "e1g1"]
+  },
+  {
+    "name": "kid_panno_setup",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "g2g3", "f8g7", "f1g2", "e8g8", "b1c3", "d7d6", "g1f3", "b8c6"]
+  },
+  {
+    "name": "kid_h3_setup",
+    "moves": ["d2d4", "g8f6", "c2c4", "g7g6", "b1c3", "f8g7", "e2e4", "d7d6", "h2h3", "e8g8"]
+  }
+]

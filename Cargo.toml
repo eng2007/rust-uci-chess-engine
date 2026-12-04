@@ -1,0 +1,17 @@
+[package]
+name = "opus_chess"
+version = "2.2.0"
+edition = "2021"
+authors = ["OpusChess contributors"]
+license = "MIT"
+description = "OpusChess - UCI Chess Engine written in Rust with multithreading"
+
+[dependencies]
+rand = "0.8"
+num_cpus = "1.16"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
